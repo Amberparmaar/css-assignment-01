@@ -1,0 +1,215 @@
+/* import fonts */
+@import url("https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@100;200;300;400;500;600;700;800;900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap");
+html {
+  scroll-behavior: smooth;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Saira Condensed", sans-serif;
+  list-style: none;
+}
+/* main */
+.main {
+  max-width: 100vw;
+  min-height: 100vh;
+  display: flex;
+  justify-content: space-between;
+}
+/* side bar */
+.aside {
+  background-color: #238f51;
+  width: 22%;
+  height: 100%;
+  text-align: center;
+  padding-top: 70px;
+  position: fixed;
+  border-radius: 13% 87% 100% 0% / 0% 100% 0% 100%;
+}
+
+.aside img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 6px solid #f05d4d;
+  outline: 3px solid white;
+  outline-offset: 3px;
+}
+
+.aside a {
+  text-decoration: none;
+  display: block;
+  color: white;
+  margin-top: 18px;
+  font-size: 16px;
+  font-weight: bold;
+  font-family: "Mulish", sans-serif;
+}
+a:hover {
+  color: #f05d4d;
+  cursor: pointer;
+  transition: 2s;
+}
+/* content */
+.content {
+  width: 77%;
+  color: #7f8286;
+  list-style: none;
+  padding-top: 70px;
+  margin-left: 24%;
+  padding-bottom: 30px;
+}
+h3,
+h4,
+h5 {
+  text-transform: uppercase;
+}
+h3 {
+  font-size: 45px;
+  color: #238f51;
+}
+h4 {
+  font-size: 28px;
+  color: #343a40;
+  margin-top: 20px;
+}
+h5 {
+  font-size: 24px;
+  padding-right: 10px;
+  font-weight: normal;
+}
+p {
+  width: 80%;
+  font-size: 16px;
+  text-align: left;
+  font-family: "Mulish", sans-serif;
+  line-height: 1.5;
+  margin-top: 20px;
+}
+#about {
+  text-transform: uppercase;
+  color: #7f8286;
+  font-size: 22px;
+}
+.contact {
+  font-family: "Saira Condensed", sans-serif;
+  font-size: 24px;
+  color: #4b4c4e;
+  display: contents;
+}
+#about a {
+  text-decoration: underline;
+  color: #f05d4d;
+  font-size: 24px;
+}
+#email:hover {
+  color: #238f51;
+  cursor: pointer;
+  transition: 2s;
+}
+h1 {
+  font-size: 90px;
+  text-transform: uppercase;
+  color: #343a40;
+}
+#about span {
+  color: #f05d4d;
+}
+/* social icons */
+.social-icons a {
+  border-radius: 50%;
+  background-color: #238f51;
+  display: inline-block;
+  color: white;
+  padding: 15px;
+  margin-top: 50px;
+  margin-right: 20px;
+  margin-bottom: 50px;
+  font-size: 18px;
+}
+.social-icons a:hover {
+  background-color: #f05d4d;
+  cursor: pointer;
+  transition: 2s;
+}
+.heading4 {
+  display: flex;
+  justify-content: space-between;
+  text-transform: capitalize;
+}
+.heading4 span {
+  color: #f05d4d;
+  font-size: 16px;
+  font-weight: normal;
+  margin-right: 40px;
+  font-family: "Mulish", sans-serif;
+}
+hr {
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+#education {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+#experience {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+.skills {
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+/* skills icons */
+.skills-icons div {
+  font-size: 40px;
+  display: inline;
+  margin-right: 10px;
+}
+.skills-icons div img {
+  width: 35px;
+  height: 40px;
+  background-color: white;
+  border-radius: 10px;
+}
+.skills-icons div:hover {
+  cursor: pointer;
+  color: #238f51;
+  transition: 2s;
+}
+#interests {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+#interests p {
+  line-height: 2;
+}
+.workflow {
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.fa-solid {
+  margin-right: 5px;
+}
+#awards {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+#list li {
+  font-family: "Mulish", sans-serif;
+  line-height: 1.5;
+}
+
+.fa-trophy {
+  color: rgb(255, 200, 0);
+  margin-right: 2px;
+}
+.scroll {
+  color: #f05d4d;
+  font-size: 40px;
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+}
